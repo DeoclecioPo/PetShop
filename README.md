@@ -13,4 +13,4 @@ principalmente de nível técnico - **IFSP**
 
 `npm run dev`
 
-Autor: **Felipe de Souza Deoclécio**
+Autor: **Denny Paulista Azevedo Filho**
