@@ -133,7 +133,7 @@ const data: Pet[] = [
 export const Pet = {
   getAll: (): Pet[] => {
     return data;
-  }
+  },
 
 getFromType: (type: PetType): Pet[] => {
   // primeira forma
@@ -168,5 +168,5 @@ getFromName: (name: string): Pet[] => {
     return data.filter(item =>
         item.name.toLocaleLowerCase().indexOf(name.toLocaleLowerCase()) > -1
     );
+    }
 }
-}'''  \\\'
